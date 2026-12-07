@@ -28,15 +28,38 @@ Each D flip-flop in the circuit has a Data (D) input, a Clock (CLK) input, and a
 /* write all the steps invloved */
 
 **PROGRAM**
+```
+module shift_reg10(clk, sin, q);
+input clk;
+input sin;
+output [3:0] q;
+reg [3:0] q;
+always @(posedge clk)
+begin
+q[0] <= sin;
+q[1] <= q[0];
+q[2] <= q[1];
+q[3] <= q[2];
+end
+endmodule
+```
 
-/* Program for flipflops and verify its truth table in quartus using Verilog programming.
+Developed by:karthiga sri G
+RegisterNumber:212225040175
 
-Developed by: RegisterNumber:
-
-*/
 
 **RTL LOGIC FOR SISO Shift Register**
 
+<img width="1282" height="459" alt="image" src="https://github.com/user-attachments/assets/bfa17be7-01d5-44c9-9efb-2fa904164cb3" />
+
+
 **TIMING DIGRAMS FOR SISO Shift Register**
 
+<img width="1530" height="541" alt="image" src="https://github.com/user-attachments/assets/28532742-e356-4056-8300-b05874420e15" />
+
+
 **RESULTS**
+
+The 4-bit Serial-In Serial-Out (SISO) Shift Register was successfully designed and implemented using Verilog HDL in Quartus Prime. The functional behavior of the circuit was validated through simulation waveforms, confirming that data shifts sequentially through the flip-flops on every positive edge of the clock signal.
+
+
